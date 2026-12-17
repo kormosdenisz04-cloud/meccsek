@@ -1,0 +1,38 @@
+name: Műsor frissítése
+on:
+  schedule:
+    - cron: "17 1 * * *" # minden éjjel, magyar idő szerint 2:17 vagy 3:17
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: frissites
+jobs:
+  frissites:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python tests/test_fetch.py
+      - run: python tools/fetch_matches.py
+      - name: Új műsor mentése
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/matches.json
+          git diff --cached --quiet || { git commit -m "Műsor frissítése"; git push; }
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v5

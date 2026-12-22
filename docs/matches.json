@@ -1,292 +1,6 @@
 {
- "updated": 1797660756,
+ "updated": 1797924805,
  "matches": [
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Panathinaikos",
-   "away": "Brighton & Hove Albion",
-   "label": "",
-   "day": "2026-12-19",
-   "time": "6:30",
-   "start": 1797658200,
-   "end": 1797664800
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "KÉZILABDA",
-   "home": "Magyarország",
-   "away": "Németország",
-   "label": "",
-   "day": "2026-12-19",
-   "time": "9:30",
-   "start": 1797669000,
-   "end": 1797670500
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "KÉZILABDA",
-   "home": "Norvégia",
-   "away": "Franciaország",
-   "label": "",
-   "day": "2026-12-19",
-   "time": "11:10",
-   "start": 1797675000,
-   "end": 1797680400
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Nyíregyháza Spartacus FC",
-   "away": "Vasas FC",
-   "label": "",
-   "day": "2026-12-19",
-   "time": "13:30",
-   "start": 1797683400,
-   "end": 1797690600
-  },
-  {
-   "channel": "Sport 1",
-   "sport": "KÉZILABDA",
-   "home": "Csurgói KK",
-   "away": "One Veszprém HC",
-   "label": "",
-   "day": "2026-12-19",
-   "time": "15:30",
-   "start": 1797690600,
-   "end": 1797698700
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "DVSC",
-   "away": "Paksi FC",
-   "label": "",
-   "day": "2026-12-19",
-   "time": "16:00",
-   "start": 1797692400,
-   "end": 1797699600
-  },
-  {
-   "channel": "Sport 1",
-   "sport": "KÉZILABDA",
-   "home": "Balatonfüredi KSE",
-   "away": "PLER-Budapest",
-   "label": "",
-   "day": "2026-12-19",
-   "time": "17:45",
-   "start": 1797698700,
-   "end": 1797706800
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Újpest FC",
-   "away": "Ferencvárosi TC",
-   "label": "",
-   "day": "2026-12-19",
-   "time": "18:30",
-   "start": 1797701400,
-   "end": 1797708600
-  },
-  {
-   "channel": "Sport 2",
-   "sport": "KÉZILABDA",
-   "home": "THW Kiel",
-   "away": "Melsungen",
-   "label": "",
-   "day": "2026-12-19",
-   "time": "19:00",
-   "start": 1797703200,
-   "end": 1797709500
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "DVSC",
-   "away": "Paksi FC",
-   "label": "",
-   "day": "2026-12-20",
-   "time": "7:30",
-   "start": 1797748200,
-   "end": 1797755400
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Újpest FC",
-   "away": "Ferencvárosi TC",
-   "label": "",
-   "day": "2026-12-20",
-   "time": "9:30",
-   "start": 1797755400,
-   "end": 1797762600
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Kispest Honvéd FC",
-   "away": "ETO FC",
-   "label": "",
-   "day": "2026-12-20",
-   "time": "13:00",
-   "start": 1797768000,
-   "end": 1797774600
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "KÉZILABDA",
-   "home": "",
-   "away": "",
-   "label": "Bronzmérkőzés",
-   "day": "2026-12-20",
-   "time": "15:15",
-   "start": 1797776100,
-   "end": 1797781500
-  },
-  {
-   "channel": "Sport 2",
-   "sport": "KÉZILABDA",
-   "home": "Hannover-Burgdorf",
-   "away": "Magdeburg",
-   "label": "",
-   "day": "2026-12-20",
-   "time": "16:30",
-   "start": 1797780600,
-   "end": 1797786900
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "KÉZILABDA",
-   "home": "",
-   "away": "",
-   "label": "Döntő",
-   "day": "2026-12-20",
-   "time": "18:00",
-   "start": 1797786000,
-   "end": 1797791400
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Kisvárda Master Good",
-   "away": "MTK Budapest",
-   "label": "",
-   "day": "2026-12-20",
-   "time": "21:15",
-   "start": 1797797700,
-   "end": 1797804900
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Puskás Akadémia FC",
-   "away": "ZTE FC",
-   "label": "",
-   "day": "2026-12-20",
-   "time": "23:15",
-   "start": 1797804900,
-   "end": 1797811200
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Kispest Honvéd FC",
-   "away": "ETO FC",
-   "label": "",
-   "day": "2026-12-21",
-   "time": "7:15",
-   "start": 1797833700,
-   "end": 1797840300
-  },
-  {
-   "channel": "Sport 1",
-   "sport": "KÉZILABDA",
-   "home": "Csurgói KK",
-   "away": "One Veszprém HC",
-   "label": "",
-   "day": "2026-12-21",
-   "time": "7:30",
-   "start": 1797834600,
-   "end": 1797841800
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Hollandia",
-   "away": "Japán",
-   "label": "",
-   "day": "2026-12-21",
-   "time": "10:15",
-   "start": 1797844500,
-   "end": 1797851700
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "KÉZILABDA",
-   "home": "",
-   "away": "",
-   "label": "Bronzmérkőzés",
-   "day": "2026-12-21",
-   "time": "17:10",
-   "start": 1797869400,
-   "end": 1797875100
-  },
-  {
-   "channel": "Sport 2",
-   "sport": "KÉZILABDA",
-   "home": "Kisvárda Master Good SE",
-   "away": "Moyra-Budaörs United Shipping",
-   "label": "",
-   "day": "2026-12-21",
-   "time": "17:30",
-   "start": 1797870600,
-   "end": 1797878700
-  },
-  {
-   "channel": "Sport 2",
-   "sport": "FUTBALL",
-   "home": "Rio Ave",
-   "away": "Benfica",
-   "label": "",
-   "day": "2026-12-21",
-   "time": "19:45",
-   "start": 1797878700,
-   "end": 1797885900
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "KÉZILABDA",
-   "home": "",
-   "away": "",
-   "label": "Döntő",
-   "day": "2026-12-21",
-   "time": "20:55",
-   "start": 1797882900,
-   "end": 1797889200
-  },
-  {
-   "channel": "Sport 2",
-   "sport": "FUTBALL",
-   "home": "Famalicao",
-   "away": "FC Porto",
-   "label": "",
-   "day": "2026-12-21",
-   "time": "21:45",
-   "start": 1797885900,
-   "end": 1797893100
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Nyíregyháza Spartacus FC",
-   "away": "Vasas FC",
-   "label": "",
-   "day": "2026-12-21",
-   "time": "22:40",
-   "start": 1797889200,
-   "end": 1797895800
-  },
   {
    "channel": "Sport 1",
    "sport": "KÉZILABDA",
@@ -296,18 +10,18 @@
    "day": "2026-12-22",
    "time": "7:30",
    "start": 1797921000,
-   "end": 1797928200
+   "end": 1797926400
   },
   {
    "channel": "M4 Sport",
    "sport": "KÉZILABDA",
-   "home": "",
-   "away": "",
-   "label": "Döntő",
+   "home": "Németország",
+   "away": "Franciaország",
+   "label": "",
    "day": "2026-12-22",
-   "time": "8:15",
-   "start": 1797923700,
-   "end": 1797930000
+   "time": "8:10",
+   "start": 1797923400,
+   "end": 1797926400
   },
   {
    "channel": "M4 Sport",
@@ -351,7 +65,7 @@
    "day": "2026-12-22",
    "time": "22:10",
    "start": 1797973800,
-   "end": 1797980400
+   "end": 1797980700
   },
   {
    "channel": "M4 Sport",
@@ -400,13 +114,13 @@
   {
    "channel": "M4 Sport",
    "sport": "KÉZILABDA",
-   "home": "",
-   "away": "",
-   "label": "Döntő",
+   "home": "Németország",
+   "away": "Franciaország",
+   "label": "",
    "day": "2026-12-23",
    "time": "22:45",
    "start": 1798062300,
-   "end": 1798068000
+   "end": 1798068900
   },
   {
    "channel": "Sport 2",
@@ -503,9 +217,9 @@
    "away": "Svédország",
    "label": "",
    "day": "2026-12-24",
-   "time": "20:40",
-   "start": 1798141200,
-   "end": 1798148100
+   "time": "20:45",
+   "start": 1798141500,
+   "end": 1798148400
   },
   {
    "channel": "Sport 1",
@@ -569,9 +283,9 @@
    "away": "Szenegál",
    "label": "",
    "day": "2026-12-25",
-   "time": "10:30",
-   "start": 1798191000,
-   "end": 1798197900
+   "time": "10:25",
+   "start": 1798190700,
+   "end": 1798198200
   },
   {
    "channel": "Sport 1",
@@ -638,6 +352,105 @@
    "time": "21:25",
    "start": 1798230300,
    "end": 1798237500
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "FUTBALL",
+   "home": "Manchester United",
+   "away": "Bayern München",
+   "label": "",
+   "day": "2026-12-26",
+   "time": "6:30",
+   "start": 1798263000,
+   "end": 1798270200
+  },
+  {
+   "channel": "M4 Sport",
+   "sport": "FUTBALL",
+   "home": "Marokkó",
+   "away": "Haiti",
+   "label": "",
+   "day": "2026-12-26",
+   "time": "9:25",
+   "start": 1798273500,
+   "end": 1798281000
+  },
+  {
+   "channel": "M4 Sport",
+   "sport": "FUTBALL",
+   "home": "Brazília",
+   "away": "Japán a 16 közé jutásért",
+   "label": "",
+   "day": "2026-12-26",
+   "time": "21:30",
+   "start": 1798317000,
+   "end": 1798324200
+  },
+  {
+   "channel": "M4 Sport",
+   "sport": "FUTBALL",
+   "home": "Algéria",
+   "away": "Ausztria",
+   "label": "",
+   "day": "2026-12-27",
+   "time": "9:25",
+   "start": 1798359900,
+   "end": 1798367400
+  },
+  {
+   "channel": "M4 Sport",
+   "sport": "FUTBALL",
+   "home": "Portugália",
+   "away": "Horvátország a 16 közé jutásért",
+   "label": "",
+   "day": "2026-12-27",
+   "time": "22:00",
+   "start": 1798405200,
+   "end": 1798413000
+  },
+  {
+   "channel": "M4 Sport",
+   "sport": "FUTBALL",
+   "home": "Belgium",
+   "away": "Szenegál a 16 közé jutásért",
+   "label": "",
+   "day": "2026-12-28",
+   "time": "10:10",
+   "start": 1798449000,
+   "end": 1798459200
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "FUTBALL",
+   "home": "Marítimo",
+   "away": "Braga",
+   "label": "",
+   "day": "2026-12-28",
+   "time": "19:00",
+   "start": 1798480800,
+   "end": 1798488000
+  },
+  {
+   "channel": "M4 Sport",
+   "sport": "FUTBALL",
+   "home": "Németország",
+   "away": "Paraguay a 16 közé jutásért",
+   "label": "",
+   "day": "2026-12-28",
+   "time": "21:30",
+   "start": 1798489800,
+   "end": 1798500300
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "FUTBALL",
+   "home": "FC Porto",
+   "away": "Nacional",
+   "label": "",
+   "day": "2026-12-28",
+   "time": "21:45",
+   "start": 1798490700,
+   "end": 1798497900
   }
  ]
 }

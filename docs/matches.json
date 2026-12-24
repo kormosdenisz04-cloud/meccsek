@@ -1,61 +1,6 @@
 {
- "updated": 1798010162,
+ "updated": 1798097201,
  "matches": [
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Anglia",
-   "away": "Horvátország",
-   "label": "",
-   "day": "2026-12-23",
-   "time": "10:15",
-   "start": 1798017300,
-   "end": 1798023600
-  },
-  {
-   "channel": "Sport 2",
-   "sport": "KÉZILABDA",
-   "home": "Gummersbach",
-   "away": "Füchse Berlin",
-   "label": "",
-   "day": "2026-12-23",
-   "time": "14:15",
-   "start": 1798031700,
-   "end": 1798038000
-  },
-  {
-   "channel": "Sport 2",
-   "sport": "KÉZILABDA",
-   "home": "Melsungen",
-   "away": "RN Löwen",
-   "label": "",
-   "day": "2026-12-23",
-   "time": "20:00",
-   "start": 1798052400,
-   "end": 1798058700
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Argentína",
-   "away": "Algéria",
-   "label": "",
-   "day": "2026-12-23",
-   "time": "20:45",
-   "start": 1798055100,
-   "end": 1798062300
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "KÉZILABDA",
-   "home": "Németország",
-   "away": "Franciaország",
-   "label": "",
-   "day": "2026-12-23",
-   "time": "22:45",
-   "start": 1798062300,
-   "end": 1798068900
-  },
   {
    "channel": "Sport 2",
    "sport": "FUTBALL",
@@ -76,7 +21,7 @@
    "day": "2026-12-24",
    "time": "10:15",
    "start": 1798103700,
-   "end": 1798110900
+   "end": 1798110000
   },
   {
    "channel": "M4 Sport",
@@ -87,7 +32,7 @@
    "day": "2026-12-24",
    "time": "11:05",
    "start": 1798106700,
-   "end": 1798113900
+   "end": 1798110000
   },
   {
    "channel": "Sport 1",
@@ -98,7 +43,7 @@
    "day": "2026-12-24",
    "time": "12:45",
    "start": 1798112700,
-   "end": 1798119900
+   "end": 1798114500
   },
   {
    "channel": "Sport 1",
@@ -338,9 +283,9 @@
    "away": "Horvátország a 16 közé jutásért",
    "label": "",
    "day": "2026-12-27",
-   "time": "22:00",
-   "start": 1798405200,
-   "end": 1798413000
+   "time": "22:30",
+   "start": 1798407000,
+   "end": 1798414800
   },
   {
    "channel": "M4 Sport",
@@ -429,6 +374,72 @@
    "time": "21:45",
    "start": 1798577100,
    "end": 1798584300
+  },
+  {
+   "channel": "M4 Sport",
+   "sport": "FUTBALL",
+   "home": "Mexikó",
+   "away": "Anglia",
+   "label": "",
+   "day": "2026-12-30",
+   "time": "10:50",
+   "start": 1798624200,
+   "end": 1798632000
+  },
+  {
+   "channel": "M4 Sport",
+   "sport": "FUTBALL",
+   "home": "Spanyolország",
+   "away": "Belgium",
+   "label": "",
+   "day": "2026-12-30",
+   "time": "13:15",
+   "start": 1798632900,
+   "end": 1798640400
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "FUTBALL",
+   "home": "Benfica",
+   "away": "Sporting",
+   "label": "",
+   "day": "2026-12-30",
+   "time": "13:30",
+   "start": 1798633800,
+   "end": 1798641000
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "KÉZILABDA",
+   "home": "MTK Budapest",
+   "away": "NEKA",
+   "label": "",
+   "day": "2026-12-30",
+   "time": "15:30",
+   "start": 1798641000,
+   "end": 1798649100
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "KÉZILABDA",
+   "home": "Győri Audi ETO KC",
+   "away": "Vác",
+   "label": "",
+   "day": "2026-12-30",
+   "time": "17:45",
+   "start": 1798649100,
+   "end": 1798657200
+  },
+  {
+   "channel": "M4 Sport",
+   "sport": "FUTBALL",
+   "home": "Norvégia",
+   "away": "Anglia",
+   "label": "",
+   "day": "2026-12-30",
+   "time": "21:50",
+   "start": 1798663800,
+   "end": 1798673400
   }
  ]
 }

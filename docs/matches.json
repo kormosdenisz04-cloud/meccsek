@@ -1,116 +1,6 @@
 {
- "updated": 1798097201,
+ "updated": 1798184440,
  "matches": [
-  {
-   "channel": "Sport 2",
-   "sport": "FUTBALL",
-   "home": "Real Madrid",
-   "away": "Eintracht Frankfurt",
-   "label": "",
-   "day": "2026-12-24",
-   "time": "7:00",
-   "start": 1798092000,
-   "end": 1798099200
-  },
-  {
-   "channel": "Sport 1",
-   "sport": "FUTBALL",
-   "home": "Real Madrid",
-   "away": "Eintracht Frankfurt",
-   "label": "",
-   "day": "2026-12-24",
-   "time": "10:15",
-   "start": 1798103700,
-   "end": 1798110000
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Uruguay",
-   "away": "Zöld-foki szigetek",
-   "label": "",
-   "day": "2026-12-24",
-   "time": "11:05",
-   "start": 1798106700,
-   "end": 1798110000
-  },
-  {
-   "channel": "Sport 1",
-   "sport": "FUTBALL",
-   "home": "Barcelona",
-   "away": "Manchester United",
-   "label": "",
-   "day": "2026-12-24",
-   "time": "12:45",
-   "start": 1798112700,
-   "end": 1798114500
-  },
-  {
-   "channel": "Sport 1",
-   "sport": "FUTBALL",
-   "home": "Real Madrid",
-   "away": "Atlético Madrid",
-   "label": "",
-   "day": "2026-12-24",
-   "time": "15:15",
-   "start": 1798121700,
-   "end": 1798131600
-  },
-  {
-   "channel": "Sport 2",
-   "sport": "KÉZILABDA",
-   "home": "Brest",
-   "away": "Győri Audi ETO KC",
-   "label": "",
-   "day": "2026-12-24",
-   "time": "18:15",
-   "start": 1798132500,
-   "end": 1798139700
-  },
-  {
-   "channel": "Sport 1",
-   "sport": "FUTBALL",
-   "home": "Manchester United",
-   "away": "Bayern München",
-   "label": "",
-   "day": "2026-12-24",
-   "time": "18:30",
-   "start": 1798133400,
-   "end": 1798140600
-  },
-  {
-   "channel": "Sport 2",
-   "sport": "KÉZILABDA",
-   "home": "Győri Audi ETO KC",
-   "away": "Metz",
-   "label": "",
-   "day": "2026-12-24",
-   "time": "20:15",
-   "start": 1798139700,
-   "end": 1798148700
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Hollandia",
-   "away": "Svédország",
-   "label": "",
-   "day": "2026-12-24",
-   "time": "20:45",
-   "start": 1798141500,
-   "end": 1798148400
-  },
-  {
-   "channel": "Sport 1",
-   "sport": "FUTBALL",
-   "home": "Liverpool",
-   "away": "Milan",
-   "label": "",
-   "day": "2026-12-24",
-   "time": "21:15",
-   "start": 1798143300,
-   "end": 1798153200
-  },
   {
    "channel": "Sport 1",
    "sport": "FUTBALL",
@@ -134,17 +24,6 @@
    "end": 1798183800
   },
   {
-   "channel": "Sport 1",
-   "sport": "KÉZILABDA",
-   "home": "Magdeburg",
-   "away": "Füchse Berlin",
-   "label": "",
-   "day": "2026-12-25",
-   "time": "9:00",
-   "start": 1798185600,
-   "end": 1798192800
-  },
-  {
    "channel": "Sport 2",
    "sport": "FUTBALL",
    "home": "Benfica",
@@ -153,7 +32,7 @@
    "day": "2026-12-25",
    "time": "9:30",
    "start": 1798187400,
-   "end": 1798194600
+   "end": 1798189200
   },
   {
    "channel": "M4 Sport",
@@ -164,18 +43,7 @@
    "day": "2026-12-25",
    "time": "10:25",
    "start": 1798190700,
-   "end": 1798198200
-  },
-  {
-   "channel": "Sport 1",
-   "sport": "KÉZILABDA",
-   "home": "Aalborg",
-   "away": "Barcelona",
-   "label": "",
-   "day": "2026-12-25",
-   "time": "11:00",
-   "start": 1798192800,
-   "end": 1798200000
+   "end": 1798192500
   },
   {
    "channel": "Sport 2",
@@ -440,6 +308,127 @@
    "time": "21:50",
    "start": 1798663800,
    "end": 1798673400
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "FUTBALL",
+   "home": "Real Madrid",
+   "away": "Eintracht Frankfurt",
+   "label": "",
+   "day": "2026-12-31",
+   "time": "7:30",
+   "start": 1798698600,
+   "end": 1798705800
+  },
+  {
+   "channel": "M4 Sport",
+   "sport": "FUTBALL",
+   "home": "Franciaország",
+   "away": "Spanyolország",
+   "label": "",
+   "day": "2026-12-31",
+   "time": "7:35",
+   "start": 1798698900,
+   "end": 1798706400
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "FUTBALL",
+   "home": "Benfica",
+   "away": "Barcelona",
+   "label": "",
+   "day": "2026-12-31",
+   "time": "10:00",
+   "start": 1798707600,
+   "end": 1798714800
+  },
+  {
+   "channel": "M4 Sport",
+   "sport": "FUTBALL",
+   "home": "Anglia",
+   "away": "Argentína",
+   "label": "",
+   "day": "2026-12-31",
+   "time": "14:00",
+   "start": 1798722000,
+   "end": 1798729500
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "FUTBALL",
+   "home": "Benfica",
+   "away": "Real Madrid",
+   "label": "",
+   "day": "2026-12-31",
+   "time": "15:00",
+   "start": 1798725600,
+   "end": 1798732800
+  },
+  {
+   "channel": "M4 Sport",
+   "sport": "FUTBALL",
+   "home": "AC Milan",
+   "away": "Ferencvárosi TC",
+   "label": "",
+   "day": "2026-12-31",
+   "time": "16:05",
+   "start": 1798729500,
+   "end": 1798736400
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "FUTBALL",
+   "home": "Liverpool",
+   "away": "FC Bruges",
+   "label": "",
+   "day": "2026-12-31",
+   "time": "17:30",
+   "start": 1798734600,
+   "end": 1798741800
+  },
+  {
+   "channel": "M4 Sport",
+   "sport": "FUTBALL",
+   "home": "Franciaország",
+   "away": "Anglia",
+   "label": "",
+   "day": "2026-12-31",
+   "time": "20:00",
+   "start": 1798743600,
+   "end": 1798751100
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "FUTBALL",
+   "home": "Liverpool",
+   "away": "Real Madrid",
+   "label": "",
+   "day": "2026-12-31",
+   "time": "20:00",
+   "start": 1798743600,
+   "end": 1798750800
+  },
+  {
+   "channel": "M4 Sport",
+   "sport": "FUTBALL",
+   "home": "Ukrajna",
+   "away": "Magyarország",
+   "label": "",
+   "day": "2026-12-31",
+   "time": "22:05",
+   "start": 1798751100,
+   "end": 1798758000
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "FUTBALL",
+   "home": "Dortmund",
+   "away": "Juventus",
+   "label": "",
+   "day": "2026-12-31",
+   "time": "22:30",
+   "start": 1798752600,
+   "end": 1798759800
   }
  ]
 }

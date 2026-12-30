@@ -36,3 +36,5 @@ jobs:
           path: docs
       - id: deploy
         uses: actions/deploy-pages@v5
+      # Csak akkor jelez hibát (és küld e-mailt), ha egy csatorna adata már 3 napnál régebbi.
+      - run: python tools/fetch_matches.py --check

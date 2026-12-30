@@ -1,6 +1,7 @@
 "use strict";
 const TZ = "Europe/Budapest";
-const OLD_AFTER = 48 * 3600;
+const OLD_AFTER = 48 * 3600;          // ennyi ideje nem futott le a frissítés
+const CHANNEL_OLD_AFTER = 96 * 3600;  // ennyi ideje nem érhető el egy csatorna műsora
 const DAYS = 7;
 const CHANNEL = { "M4 Sport": "M4", "Sport 1": "S1", "Sport 2": "S2" };
 const list = document.getElementById("list");
@@ -44,7 +45,9 @@ function draw() {
   if (!data) {
     out.append(el("p", "note", "Most nem látszik a műsor. Szólj Denisznek!"));
   } else {
-    if (now - data.updated > OLD_AFTER) out.append(el("p", "old", "A műsor nem friss. Szólj Denisznek!"));
+    const old = now - data.updated > OLD_AFTER
+      || Object.values(data.channels || {}).some((at) => now - at > CHANNEL_OLD_AFTER);
+    if (old) out.append(el("p", "old", "A műsor nem friss. Szólj Denisznek!"));
     const today = dayKey.format(new Date());
     const left = data.matches.filter((m) => m.end > now);
     for (let n = 0; n < DAYS; n++) {

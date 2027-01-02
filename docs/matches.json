@@ -1,88 +1,11 @@
 {
- "updated": 1798791575,
+ "updated": 1798875898,
  "channels": {
-  "M4 Sport": 1798791575,
-  "Sport 1": 1798703854,
-  "Sport 2": 1798703854
+  "M4 Sport": 1798875898,
+  "Sport 1": 1798875898,
+  "Sport 2": 1798875898
  },
  "matches": [
-  {
-   "channel": "Sport 1",
-   "sport": "KÉZILABDA",
-   "home": "Győri Audi ETO KC",
-   "away": "Vác",
-   "label": "",
-   "day": "2027-01-01",
-   "time": "8:00",
-   "start": 1798786800,
-   "end": 1798794000
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "SC Freiburg",
-   "away": "Aston Villa FC",
-   "label": "",
-   "day": "2027-01-01",
-   "time": "9:31",
-   "start": 1798792296,
-   "end": 1798798927
-  },
-  {
-   "channel": "Sport 1",
-   "sport": "FUTBALL",
-   "home": "Barcelona",
-   "away": "Manchester United",
-   "label": "",
-   "day": "2027-01-01",
-   "time": "11:30",
-   "start": 1798799400,
-   "end": 1798806600
-  },
-  {
-   "channel": "Sport 2",
-   "sport": "KÉZILABDA",
-   "home": "Győri Audi ETO KC",
-   "away": "Vác",
-   "label": "",
-   "day": "2027-01-01",
-   "time": "13:00",
-   "start": 1798804800,
-   "end": 1798812000
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Spanyolország",
-   "away": "Argentína",
-   "label": "",
-   "day": "2027-01-01",
-   "time": "13:09",
-   "start": 1798805364,
-   "end": 1798815443
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "FUTBALL",
-   "home": "Ukrajna",
-   "away": "Magyarország",
-   "label": "",
-   "day": "2027-01-01",
-   "time": "18:08",
-   "start": 1798823310,
-   "end": 1798829830
-  },
-  {
-   "channel": "M4 Sport",
-   "sport": "KÉZILABDA",
-   "home": "Magyarország",
-   "away": "Románia",
-   "label": "",
-   "day": "2027-01-01",
-   "time": "20:00",
-   "start": 1798830016,
-   "end": 1798835631
-  },
   {
    "channel": "M4 Sport",
    "sport": "FUTBALL",
@@ -91,8 +14,8 @@
    "label": "",
    "day": "2027-01-02",
    "time": "9:07",
-   "start": 1798877259,
-   "end": 1798884420
+   "start": 1798877264,
+   "end": 1798884330
   },
   {
    "channel": "Sport 1",
@@ -103,7 +26,18 @@
    "day": "2027-01-02",
    "time": "12:00",
    "start": 1798887600,
-   "end": 1798894800
+   "end": 1798889400
+  },
+  {
+   "channel": "Sport 1",
+   "sport": "FUTBALL",
+   "home": "Cagliari",
+   "away": "Genoa",
+   "label": "",
+   "day": "2027-01-02",
+   "time": "12:30",
+   "start": 1798889400,
+   "end": 1798890300
   },
   {
    "channel": "Sport 1",
@@ -124,8 +58,8 @@
    "label": "",
    "day": "2027-01-02",
    "time": "20:05",
-   "start": 1798916715,
-   "end": 1798922340
+   "start": 1798916717,
+   "end": 1798922058
   },
   {
    "channel": "Sport 2",
@@ -146,8 +80,8 @@
    "label": "",
    "day": "2027-01-03",
    "time": "20:05",
-   "start": 1799003100,
-   "end": 1799010000
+   "start": 1799003105,
+   "end": 1799009727
   },
   {
    "channel": "Sport 2",
@@ -179,8 +113,8 @@
    "label": "",
    "day": "2027-01-04",
    "time": "20:30",
-   "start": 1799091000,
-   "end": 1799098200
+   "start": 1799091018,
+   "end": 1799097859
   },
   {
    "channel": "Sport 1",
@@ -678,6 +612,28 @@
    "end": 1799541000
   },
   {
+   "channel": "Sport 2",
+   "sport": "KÉZILABDA",
+   "home": "CSM Bucuresti",
+   "away": "FTC-Toyota Kovács",
+   "label": "",
+   "day": "2027-01-10",
+   "time": "6:45",
+   "start": 1799559900,
+   "end": 1799567100
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "KÉZILABDA",
+   "home": "Győri Audi ETO KC",
+   "away": "Odense",
+   "label": "",
+   "day": "2027-01-10",
+   "time": "8:45",
+   "start": 1799567100,
+   "end": 1799573400
+  },
+  {
    "channel": "M4 Sport",
    "sport": "KÉZILABDA",
    "home": "Magyarország",
@@ -700,6 +656,17 @@
    "end": 1799577960
   },
   {
+   "channel": "Sport 1",
+   "sport": "KÉZILABDA",
+   "home": "CSM Bucuresti",
+   "away": "FTC-Toyota Kovács",
+   "label": "",
+   "day": "2027-01-10",
+   "time": "11:45",
+   "start": 1799577900,
+   "end": 1799585100
+  },
+  {
    "channel": "M4 Sport",
    "sport": "KÉZILABDA",
    "home": "Magyarország",
@@ -711,6 +678,28 @@
    "end": 1799585100
   },
   {
+   "channel": "Sport 1",
+   "sport": "KÉZILABDA",
+   "home": "Dijon",
+   "away": "MOL Esztergom",
+   "label": "",
+   "day": "2027-01-10",
+   "time": "13:45",
+   "start": 1799585100,
+   "end": 1799592300
+  },
+  {
+   "channel": "Sport 1",
+   "sport": "KÉZILABDA",
+   "home": "",
+   "away": "",
+   "label": "Döntő",
+   "day": "2027-01-10",
+   "time": "16:15",
+   "start": 1799594100,
+   "end": 1799603100
+  },
+  {
    "channel": "M4 Sport",
    "sport": "KÉZILABDA",
    "home": "Magyarország",
@@ -720,6 +709,105 @@
    "time": "19:52",
    "start": 1799607120,
    "end": 1799613421
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "FUTBALL",
+   "home": "Braga",
+   "away": "FC Porto",
+   "label": "",
+   "day": "2027-01-10",
+   "time": "21:30",
+   "start": 1799613000,
+   "end": 1799620200
+  },
+  {
+   "channel": "Sport 1",
+   "sport": "KÉZILABDA",
+   "home": "CSM Bucuresti",
+   "away": "FTC-Toyota Kovács",
+   "label": "",
+   "day": "2027-01-11",
+   "time": "6:00",
+   "start": 1799643600,
+   "end": 1799650800
+  },
+  {
+   "channel": "Sport 1",
+   "sport": "KÉZILABDA",
+   "home": "Győri Audi ETO KC",
+   "away": "Odense",
+   "label": "",
+   "day": "2027-01-11",
+   "time": "8:00",
+   "start": 1799650800,
+   "end": 1799657100
+  },
+  {
+   "channel": "Sport 1",
+   "sport": "KÉZILABDA",
+   "home": "DVSC Skyline",
+   "away": "Tertnes Bergen",
+   "label": "",
+   "day": "2027-01-11",
+   "time": "9:45",
+   "start": 1799657100,
+   "end": 1799664300
+  },
+  {
+   "channel": "M4 Sport",
+   "sport": "FUTBALL",
+   "home": "Ferencvárosi TC",
+   "away": "Újpest FC",
+   "label": "",
+   "day": "2027-01-11",
+   "time": "10:31",
+   "start": 1799659860,
+   "end": 1799667001
+  },
+  {
+   "channel": "Sport 1",
+   "sport": "KÉZILABDA",
+   "home": "Dijon",
+   "away": "MOL Esztergom",
+   "label": "",
+   "day": "2027-01-11",
+   "time": "11:45",
+   "start": 1799664300,
+   "end": 1799671500
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "KÉZILABDA",
+   "home": "CSM Bucuresti",
+   "away": "FTC-Toyota Kovács",
+   "label": "",
+   "day": "2027-01-11",
+   "time": "16:00",
+   "start": 1799679600,
+   "end": 1799686800
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "KÉZILABDA",
+   "home": "Győri Audi ETO KC",
+   "away": "Odense",
+   "label": "",
+   "day": "2027-01-11",
+   "time": "18:00",
+   "start": 1799686800,
+   "end": 1799693100
+  },
+  {
+   "channel": "Sport 2",
+   "sport": "KÉZILABDA",
+   "home": "",
+   "away": "",
+   "label": "Döntő",
+   "day": "2027-01-11",
+   "time": "19:45",
+   "start": 1799693100,
+   "end": 1799699400
   }
  ]
 }
